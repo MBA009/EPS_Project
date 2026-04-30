@@ -1,0 +1,1834 @@
+{
+  "per_condition_encounter_counts": {
+    "description": "Per-condition encounter counts \u2014 BFV Encrypt\u2192Decrypt",
+    "overhead": {
+      "plaintext_total": 38335,
+      "he_total": 38335,
+      "absolute_error": 0,
+      "relative_error": 0.0,
+      "plain_time_ms": 0.0047,
+      "he_time_ms": 5.362,
+      "overhead_factor": 1140.9,
+      "plain_memory_kb": 2.1,
+      "peak_memory_kb": 5.1
+    },
+    "conditions": [
+      {
+        "condition_code": "1734006",
+        "plaintext_count": 1,
+        "he_count": 1,
+        "match": true
+      },
+      {
+        "condition_code": "4557003",
+        "plaintext_count": 2,
+        "he_count": 2,
+        "match": true
+      },
+      {
+        "condition_code": "5602001",
+        "plaintext_count": 10,
+        "he_count": 10,
+        "match": true
+      },
+      {
+        "condition_code": "6072007",
+        "plaintext_count": 7,
+        "he_count": 7,
+        "match": true
+      },
+      {
+        "condition_code": "6525002",
+        "plaintext_count": 49,
+        "he_count": 49,
+        "match": true
+      },
+      {
+        "condition_code": "7200002",
+        "plaintext_count": 8,
+        "he_count": 8,
+        "match": true
+      },
+      {
+        "condition_code": "10509002",
+        "plaintext_count": 548,
+        "he_count": 548,
+        "match": true
+      },
+      {
+        "condition_code": "14760008",
+        "plaintext_count": 2,
+        "he_count": 2,
+        "match": true
+      },
+      {
+        "condition_code": "15802004",
+        "plaintext_count": 2,
+        "he_count": 2,
+        "match": true
+      },
+      {
+        "condition_code": "16114001",
+        "plaintext_count": 31,
+        "he_count": 31,
+        "match": true
+      },
+      {
+        "condition_code": "18718003",
+        "plaintext_count": 824,
+        "he_count": 824,
+        "match": true
+      },
+      {
+        "condition_code": "19169002",
+        "plaintext_count": 51,
+        "he_count": 51,
+        "match": true
+      },
+      {
+        "condition_code": "22253000",
+        "plaintext_count": 2,
+        "he_count": 2,
+        "match": true
+      },
+      {
+        "condition_code": "22298006",
+        "plaintext_count": 30,
+        "he_count": 30,
+        "match": true
+      },
+      {
+        "condition_code": "24079001",
+        "plaintext_count": 21,
+        "he_count": 21,
+        "match": true
+      },
+      {
+        "condition_code": "25064002",
+        "plaintext_count": 16,
+        "he_count": 16,
+        "match": true
+      },
+      {
+        "condition_code": "26929004",
+        "plaintext_count": 20,
+        "he_count": 20,
+        "match": true
+      },
+      {
+        "condition_code": "27942005",
+        "plaintext_count": 5,
+        "he_count": 5,
+        "match": true
+      },
+      {
+        "condition_code": "30832001",
+        "plaintext_count": 12,
+        "he_count": 12,
+        "match": true
+      },
+      {
+        "condition_code": "32911000",
+        "plaintext_count": 19,
+        "he_count": 19,
+        "match": true
+      },
+      {
+        "condition_code": "33737001",
+        "plaintext_count": 20,
+        "he_count": 20,
+        "match": true
+      },
+      {
+        "condition_code": "35999006",
+        "plaintext_count": 20,
+        "he_count": 20,
+        "match": true
+      },
+      {
+        "condition_code": "36955009",
+        "plaintext_count": 49,
+        "he_count": 49,
+        "match": true
+      },
+      {
+        "condition_code": "36971009",
+        "plaintext_count": 62,
+        "he_count": 62,
+        "match": true
+      },
+      {
+        "condition_code": "37320007",
+        "plaintext_count": 130,
+        "he_count": 130,
+        "match": true
+      },
+      {
+        "condition_code": "37849005",
+        "plaintext_count": 1,
+        "he_count": 1,
+        "match": true
+      },
+      {
+        "condition_code": "39848009",
+        "plaintext_count": 46,
+        "he_count": 46,
+        "match": true
+      },
+      {
+        "condition_code": "39898005",
+        "plaintext_count": 63,
+        "he_count": 63,
+        "match": true
+      },
+      {
+        "condition_code": "40055000",
+        "plaintext_count": 228,
+        "he_count": 228,
+        "match": true
+      },
+      {
+        "condition_code": "40275004",
+        "plaintext_count": 9,
+        "he_count": 9,
+        "match": true
+      },
+      {
+        "condition_code": "43724002",
+        "plaintext_count": 14,
+        "he_count": 14,
+        "match": true
+      },
+      {
+        "condition_code": "43878008",
+        "plaintext_count": 163,
+        "he_count": 163,
+        "match": true
+      },
+      {
+        "condition_code": "44054006",
+        "plaintext_count": 74,
+        "he_count": 74,
+        "match": true
+      },
+      {
+        "condition_code": "44465007",
+        "plaintext_count": 116,
+        "he_count": 116,
+        "match": true
+      },
+      {
+        "condition_code": "45816000",
+        "plaintext_count": 3,
+        "he_count": 3,
+        "match": true
+      },
+      {
+        "condition_code": "46177005",
+        "plaintext_count": 18,
+        "he_count": 18,
+        "match": true
+      },
+      {
+        "condition_code": "46752004",
+        "plaintext_count": 16,
+        "he_count": 16,
+        "match": true
+      },
+      {
+        "condition_code": "47505003",
+        "plaintext_count": 1,
+        "he_count": 1,
+        "match": true
+      },
+      {
+        "condition_code": "47693006",
+        "plaintext_count": 4,
+        "he_count": 4,
+        "match": true
+      },
+      {
+        "condition_code": "48333001",
+        "plaintext_count": 51,
+        "he_count": 51,
+        "match": true
+      },
+      {
+        "condition_code": "48724000",
+        "plaintext_count": 4,
+        "he_count": 4,
+        "match": true
+      },
+      {
+        "condition_code": "49436004",
+        "plaintext_count": 7,
+        "he_count": 7,
+        "match": true
+      },
+      {
+        "condition_code": "49727002",
+        "plaintext_count": 66,
+        "he_count": 66,
+        "match": true
+      },
+      {
+        "condition_code": "53827007",
+        "plaintext_count": 2,
+        "he_count": 2,
+        "match": true
+      },
+      {
+        "condition_code": "55822004",
+        "plaintext_count": 108,
+        "he_count": 108,
+        "match": true
+      },
+      {
+        "condition_code": "56018004",
+        "plaintext_count": 18,
+        "he_count": 18,
+        "match": true
+      },
+      {
+        "condition_code": "57676002",
+        "plaintext_count": 15,
+        "he_count": 15,
+        "match": true
+      },
+      {
+        "condition_code": "58150001",
+        "plaintext_count": 32,
+        "he_count": 32,
+        "match": true
+      },
+      {
+        "condition_code": "59621000",
+        "plaintext_count": 237,
+        "he_count": 237,
+        "match": true
+      },
+      {
+        "condition_code": "60234000",
+        "plaintext_count": 11,
+        "he_count": 11,
+        "match": true
+      },
+      {
+        "condition_code": "60573004",
+        "plaintext_count": 8,
+        "he_count": 8,
+        "match": true
+      },
+      {
+        "condition_code": "61804006",
+        "plaintext_count": 54,
+        "he_count": 54,
+        "match": true
+      },
+      {
+        "condition_code": "62106007",
+        "plaintext_count": 63,
+        "he_count": 63,
+        "match": true
+      },
+      {
+        "condition_code": "62564004",
+        "plaintext_count": 13,
+        "he_count": 13,
+        "match": true
+      },
+      {
+        "condition_code": "62718007",
+        "plaintext_count": 1,
+        "he_count": 1,
+        "match": true
+      },
+      {
+        "condition_code": "64859006",
+        "plaintext_count": 39,
+        "he_count": 39,
+        "match": true
+      },
+      {
+        "condition_code": "65275009",
+        "plaintext_count": 2,
+        "he_count": 2,
+        "match": true
+      },
+      {
+        "condition_code": "65363002",
+        "plaintext_count": 191,
+        "he_count": 191,
+        "match": true
+      },
+      {
+        "condition_code": "65710008",
+        "plaintext_count": 6,
+        "he_count": 6,
+        "match": true
+      },
+      {
+        "condition_code": "65966004",
+        "plaintext_count": 53,
+        "he_count": 53,
+        "match": true
+      },
+      {
+        "condition_code": "66383009",
+        "plaintext_count": 2871,
+        "he_count": 2871,
+        "match": true
+      },
+      {
+        "condition_code": "67782005",
+        "plaintext_count": 8,
+        "he_count": 8,
+        "match": true
+      },
+      {
+        "condition_code": "67787004",
+        "plaintext_count": 1,
+        "he_count": 1,
+        "match": true
+      },
+      {
+        "condition_code": "68235000",
+        "plaintext_count": 3,
+        "he_count": 3,
+        "match": true
+      },
+      {
+        "condition_code": "68496003",
+        "plaintext_count": 57,
+        "he_count": 57,
+        "match": true
+      },
+      {
+        "condition_code": "68962001",
+        "plaintext_count": 15,
+        "he_count": 15,
+        "match": true
+      },
+      {
+        "condition_code": "69896004",
+        "plaintext_count": 2,
+        "he_count": 2,
+        "match": true
+      },
+      {
+        "condition_code": "70704007",
+        "plaintext_count": 45,
+        "he_count": 45,
+        "match": true
+      },
+      {
+        "condition_code": "72892002",
+        "plaintext_count": 431,
+        "he_count": 431,
+        "match": true
+      },
+      {
+        "condition_code": "73430006",
+        "plaintext_count": 18,
+        "he_count": 18,
+        "match": true
+      },
+      {
+        "condition_code": "73438004",
+        "plaintext_count": 369,
+        "he_count": 369,
+        "match": true
+      },
+      {
+        "condition_code": "73595000",
+        "plaintext_count": 2884,
+        "he_count": 2884,
+        "match": true
+      },
+      {
+        "condition_code": "74400008",
+        "plaintext_count": 9,
+        "he_count": 9,
+        "match": true
+      },
+      {
+        "condition_code": "75498004",
+        "plaintext_count": 66,
+        "he_count": 66,
+        "match": true
+      },
+      {
+        "condition_code": "76571007",
+        "plaintext_count": 5,
+        "he_count": 5,
+        "match": true
+      },
+      {
+        "condition_code": "78275009",
+        "plaintext_count": 45,
+        "he_count": 45,
+        "match": true
+      },
+      {
+        "condition_code": "79586000",
+        "plaintext_count": 9,
+        "he_count": 9,
+        "match": true
+      },
+      {
+        "condition_code": "80394007",
+        "plaintext_count": 37,
+        "he_count": 37,
+        "match": true
+      },
+      {
+        "condition_code": "80583007",
+        "plaintext_count": 134,
+        "he_count": 134,
+        "match": true
+      },
+      {
+        "condition_code": "81629009",
+        "plaintext_count": 3,
+        "he_count": 3,
+        "match": true
+      },
+      {
+        "condition_code": "82423001",
+        "plaintext_count": 271,
+        "he_count": 271,
+        "match": true
+      },
+      {
+        "condition_code": "83664006",
+        "plaintext_count": 5,
+        "he_count": 5,
+        "match": true
+      },
+      {
+        "condition_code": "84229001",
+        "plaintext_count": 28,
+        "he_count": 28,
+        "match": true
+      },
+      {
+        "condition_code": "84757009",
+        "plaintext_count": 22,
+        "he_count": 22,
+        "match": true
+      },
+      {
+        "condition_code": "85116003",
+        "plaintext_count": 13,
+        "he_count": 13,
+        "match": true
+      },
+      {
+        "condition_code": "86406008",
+        "plaintext_count": 6,
+        "he_count": 6,
+        "match": true
+      },
+      {
+        "condition_code": "87433001",
+        "plaintext_count": 15,
+        "he_count": 15,
+        "match": true
+      },
+      {
+        "condition_code": "88805009",
+        "plaintext_count": 27,
+        "he_count": 27,
+        "match": true
+      },
+      {
+        "condition_code": "90460009",
+        "plaintext_count": 46,
+        "he_count": 46,
+        "match": true
+      },
+      {
+        "condition_code": "90560007",
+        "plaintext_count": 7,
+        "he_count": 7,
+        "match": true
+      },
+      {
+        "condition_code": "91302008",
+        "plaintext_count": 34,
+        "he_count": 34,
+        "match": true
+      },
+      {
+        "condition_code": "91434003",
+        "plaintext_count": 1,
+        "he_count": 1,
+        "match": true
+      },
+      {
+        "condition_code": "92691004",
+        "plaintext_count": 17,
+        "he_count": 17,
+        "match": true
+      },
+      {
+        "condition_code": "93143009",
+        "plaintext_count": 1,
+        "he_count": 1,
+        "match": true
+      },
+      {
+        "condition_code": "93761005",
+        "plaintext_count": 2,
+        "he_count": 2,
+        "match": true
+      },
+      {
+        "condition_code": "94260004",
+        "plaintext_count": 1,
+        "he_count": 1,
+        "match": true
+      },
+      {
+        "condition_code": "94503003",
+        "plaintext_count": 4,
+        "he_count": 4,
+        "match": true
+      },
+      {
+        "condition_code": "95417003",
+        "plaintext_count": 2,
+        "he_count": 2,
+        "match": true
+      },
+      {
+        "condition_code": "105531004",
+        "plaintext_count": 144,
+        "he_count": 144,
+        "match": true
+      },
+      {
+        "condition_code": "109570002",
+        "plaintext_count": 605,
+        "he_count": 605,
+        "match": true
+      },
+      {
+        "condition_code": "109838007",
+        "plaintext_count": 6,
+        "he_count": 6,
+        "match": true
+      },
+      {
+        "condition_code": "109989006",
+        "plaintext_count": 1,
+        "he_count": 1,
+        "match": true
+      },
+      {
+        "condition_code": "110030002",
+        "plaintext_count": 82,
+        "he_count": 82,
+        "match": true
+      },
+      {
+        "condition_code": "110359009",
+        "plaintext_count": 2,
+        "he_count": 2,
+        "match": true
+      },
+      {
+        "condition_code": "111287006",
+        "plaintext_count": 1,
+        "he_count": 1,
+        "match": true
+      },
+      {
+        "condition_code": "125601008",
+        "plaintext_count": 25,
+        "he_count": 25,
+        "match": true
+      },
+      {
+        "condition_code": "125605004",
+        "plaintext_count": 176,
+        "he_count": 176,
+        "match": true
+      },
+      {
+        "condition_code": "126906006",
+        "plaintext_count": 18,
+        "he_count": 18,
+        "match": true
+      },
+      {
+        "condition_code": "127013003",
+        "plaintext_count": 92,
+        "he_count": 92,
+        "match": true
+      },
+      {
+        "condition_code": "127294003",
+        "plaintext_count": 7,
+        "he_count": 7,
+        "match": true
+      },
+      {
+        "condition_code": "127295002",
+        "plaintext_count": 3,
+        "he_count": 3,
+        "match": true
+      },
+      {
+        "condition_code": "128188000",
+        "plaintext_count": 4,
+        "he_count": 4,
+        "match": true
+      },
+      {
+        "condition_code": "128302006",
+        "plaintext_count": 2,
+        "he_count": 2,
+        "match": true
+      },
+      {
+        "condition_code": "128613002",
+        "plaintext_count": 39,
+        "he_count": 39,
+        "match": true
+      },
+      {
+        "condition_code": "156073000",
+        "plaintext_count": 22,
+        "he_count": 22,
+        "match": true
+      },
+      {
+        "condition_code": "157265008",
+        "plaintext_count": 1,
+        "he_count": 1,
+        "match": true
+      },
+      {
+        "condition_code": "160701002",
+        "plaintext_count": 1,
+        "he_count": 1,
+        "match": true
+      },
+      {
+        "condition_code": "160903007",
+        "plaintext_count": 2737,
+        "he_count": 2737,
+        "match": true
+      },
+      {
+        "condition_code": "160904001",
+        "plaintext_count": 1669,
+        "he_count": 1669,
+        "match": true
+      },
+      {
+        "condition_code": "160968000",
+        "plaintext_count": 307,
+        "he_count": 307,
+        "match": true
+      },
+      {
+        "condition_code": "161665007",
+        "plaintext_count": 21,
+        "he_count": 21,
+        "match": true
+      },
+      {
+        "condition_code": "161744009",
+        "plaintext_count": 183,
+        "he_count": 183,
+        "match": true
+      },
+      {
+        "condition_code": "162573006",
+        "plaintext_count": 7,
+        "he_count": 7,
+        "match": true
+      },
+      {
+        "condition_code": "162864005",
+        "plaintext_count": 538,
+        "he_count": 538,
+        "match": true
+      },
+      {
+        "condition_code": "183996000",
+        "plaintext_count": 29,
+        "he_count": 29,
+        "match": true
+      },
+      {
+        "condition_code": "185086009",
+        "plaintext_count": 14,
+        "he_count": 14,
+        "match": true
+      },
+      {
+        "condition_code": "192127007",
+        "plaintext_count": 20,
+        "he_count": 20,
+        "match": true
+      },
+      {
+        "condition_code": "195662009",
+        "plaintext_count": 700,
+        "he_count": 700,
+        "match": true
+      },
+      {
+        "condition_code": "195967001",
+        "plaintext_count": 3,
+        "he_count": 3,
+        "match": true
+      },
+      {
+        "condition_code": "196416002",
+        "plaintext_count": 41,
+        "he_count": 41,
+        "match": true
+      },
+      {
+        "condition_code": "197927001",
+        "plaintext_count": 49,
+        "he_count": 49,
+        "match": true
+      },
+      {
+        "condition_code": "198992004",
+        "plaintext_count": 20,
+        "he_count": 20,
+        "match": true
+      },
+      {
+        "condition_code": "201834006",
+        "plaintext_count": 23,
+        "he_count": 23,
+        "match": true
+      },
+      {
+        "condition_code": "203082005",
+        "plaintext_count": 21,
+        "he_count": 21,
+        "match": true
+      },
+      {
+        "condition_code": "203646004",
+        "plaintext_count": 36,
+        "he_count": 36,
+        "match": true
+      },
+      {
+        "condition_code": "204949001",
+        "plaintext_count": 1,
+        "he_count": 1,
+        "match": true
+      },
+      {
+        "condition_code": "213150003",
+        "plaintext_count": 3,
+        "he_count": 3,
+        "match": true
+      },
+      {
+        "condition_code": "221360009",
+        "plaintext_count": 3,
+        "he_count": 3,
+        "match": true
+      },
+      {
+        "condition_code": "224295006",
+        "plaintext_count": 95,
+        "he_count": 95,
+        "match": true
+      },
+      {
+        "condition_code": "224299000",
+        "plaintext_count": 523,
+        "he_count": 523,
+        "match": true
+      },
+      {
+        "condition_code": "230265002",
+        "plaintext_count": 6,
+        "he_count": 6,
+        "match": true
+      },
+      {
+        "condition_code": "230690007",
+        "plaintext_count": 4,
+        "he_count": 4,
+        "match": true
+      },
+      {
+        "condition_code": "232353008",
+        "plaintext_count": 23,
+        "he_count": 23,
+        "match": true
+      },
+      {
+        "condition_code": "233604007",
+        "plaintext_count": 25,
+        "he_count": 25,
+        "match": true
+      },
+      {
+        "condition_code": "233678006",
+        "plaintext_count": 26,
+        "he_count": 26,
+        "match": true
+      },
+      {
+        "condition_code": "235595009",
+        "plaintext_count": 4,
+        "he_count": 4,
+        "match": true
+      },
+      {
+        "condition_code": "235919008",
+        "plaintext_count": 2,
+        "he_count": 2,
+        "match": true
+      },
+      {
+        "condition_code": "236077008",
+        "plaintext_count": 7,
+        "he_count": 7,
+        "match": true
+      },
+      {
+        "condition_code": "237602007",
+        "plaintext_count": 148,
+        "he_count": 148,
+        "match": true
+      },
+      {
+        "condition_code": "239720000",
+        "plaintext_count": 6,
+        "he_count": 6,
+        "match": true
+      },
+      {
+        "condition_code": "239872002",
+        "plaintext_count": 24,
+        "he_count": 24,
+        "match": true
+      },
+      {
+        "condition_code": "239873007",
+        "plaintext_count": 52,
+        "he_count": 52,
+        "match": true
+      },
+      {
+        "condition_code": "241929008",
+        "plaintext_count": 18,
+        "he_count": 18,
+        "match": true
+      },
+      {
+        "condition_code": "248595008",
+        "plaintext_count": 33,
+        "he_count": 33,
+        "match": true
+      },
+      {
+        "condition_code": "249497008",
+        "plaintext_count": 7,
+        "he_count": 7,
+        "match": true
+      },
+      {
+        "condition_code": "254637007",
+        "plaintext_count": 7,
+        "he_count": 7,
+        "match": true
+      },
+      {
+        "condition_code": "254837009",
+        "plaintext_count": 15,
+        "he_count": 15,
+        "match": true
+      },
+      {
+        "condition_code": "262521009",
+        "plaintext_count": 1,
+        "he_count": 1,
+        "match": true
+      },
+      {
+        "condition_code": "262574004",
+        "plaintext_count": 5,
+        "he_count": 5,
+        "match": true
+      },
+      {
+        "condition_code": "263102004",
+        "plaintext_count": 30,
+        "he_count": 30,
+        "match": true
+      },
+      {
+        "condition_code": "263172003",
+        "plaintext_count": 3,
+        "he_count": 3,
+        "match": true
+      },
+      {
+        "condition_code": "266934004",
+        "plaintext_count": 129,
+        "he_count": 129,
+        "match": true
+      },
+      {
+        "condition_code": "266948004",
+        "plaintext_count": 194,
+        "he_count": 194,
+        "match": true
+      },
+      {
+        "condition_code": "267020005",
+        "plaintext_count": 109,
+        "he_count": 109,
+        "match": true
+      },
+      {
+        "condition_code": "267036007",
+        "plaintext_count": 18,
+        "he_count": 18,
+        "match": true
+      },
+      {
+        "condition_code": "267102003",
+        "plaintext_count": 14,
+        "he_count": 14,
+        "match": true
+      },
+      {
+        "condition_code": "267253006",
+        "plaintext_count": 9,
+        "he_count": 9,
+        "match": true
+      },
+      {
+        "condition_code": "271737000",
+        "plaintext_count": 398,
+        "he_count": 398,
+        "match": true
+      },
+      {
+        "condition_code": "271825005",
+        "plaintext_count": 19,
+        "he_count": 19,
+        "match": true
+      },
+      {
+        "condition_code": "274531002",
+        "plaintext_count": 161,
+        "he_count": 161,
+        "match": true
+      },
+      {
+        "condition_code": "278558000",
+        "plaintext_count": 117,
+        "he_count": 117,
+        "match": true
+      },
+      {
+        "condition_code": "278588009",
+        "plaintext_count": 121,
+        "he_count": 121,
+        "match": true
+      },
+      {
+        "condition_code": "278598003",
+        "plaintext_count": 121,
+        "he_count": 121,
+        "match": true
+      },
+      {
+        "condition_code": "278602001",
+        "plaintext_count": 113,
+        "he_count": 113,
+        "match": true
+      },
+      {
+        "condition_code": "278860009",
+        "plaintext_count": 198,
+        "he_count": 198,
+        "match": true
+      },
+      {
+        "condition_code": "283371005",
+        "plaintext_count": 29,
+        "he_count": 29,
+        "match": true
+      },
+      {
+        "condition_code": "283385000",
+        "plaintext_count": 41,
+        "he_count": 41,
+        "match": true
+      },
+      {
+        "condition_code": "283545005",
+        "plaintext_count": 5,
+        "he_count": 5,
+        "match": true
+      },
+      {
+        "condition_code": "284549007",
+        "plaintext_count": 28,
+        "he_count": 28,
+        "match": true
+      },
+      {
+        "condition_code": "284551006",
+        "plaintext_count": 24,
+        "he_count": 24,
+        "match": true
+      },
+      {
+        "condition_code": "288959006",
+        "plaintext_count": 2,
+        "he_count": 2,
+        "match": true
+      },
+      {
+        "condition_code": "302870006",
+        "plaintext_count": 74,
+        "he_count": 74,
+        "match": true
+      },
+      {
+        "condition_code": "307426000",
+        "plaintext_count": 129,
+        "he_count": 129,
+        "match": true
+      },
+      {
+        "condition_code": "307731004",
+        "plaintext_count": 13,
+        "he_count": 13,
+        "match": true
+      },
+      {
+        "condition_code": "312157006",
+        "plaintext_count": 5,
+        "he_count": 5,
+        "match": true
+      },
+      {
+        "condition_code": "312608009",
+        "plaintext_count": 146,
+        "he_count": 146,
+        "match": true
+      },
+      {
+        "condition_code": "314529007",
+        "plaintext_count": 7511,
+        "he_count": 7511,
+        "match": true
+      },
+      {
+        "condition_code": "315268008",
+        "plaintext_count": 22,
+        "he_count": 22,
+        "match": true
+      },
+      {
+        "condition_code": "359817006",
+        "plaintext_count": 10,
+        "he_count": 10,
+        "match": true
+      },
+      {
+        "condition_code": "361055000",
+        "plaintext_count": 86,
+        "he_count": 86,
+        "match": true
+      },
+      {
+        "condition_code": "363406005",
+        "plaintext_count": 4,
+        "he_count": 4,
+        "match": true
+      },
+      {
+        "condition_code": "367498001",
+        "plaintext_count": 11,
+        "he_count": 11,
+        "match": true
+      },
+      {
+        "condition_code": "370143000",
+        "plaintext_count": 6,
+        "he_count": 6,
+        "match": true
+      },
+      {
+        "condition_code": "370247008",
+        "plaintext_count": 24,
+        "he_count": 24,
+        "match": true
+      },
+      {
+        "condition_code": "384709000",
+        "plaintext_count": 161,
+        "he_count": 161,
+        "match": true
+      },
+      {
+        "condition_code": "386661006",
+        "plaintext_count": 80,
+        "he_count": 80,
+        "match": true
+      },
+      {
+        "condition_code": "389087006",
+        "plaintext_count": 19,
+        "he_count": 19,
+        "match": true
+      },
+      {
+        "condition_code": "398152000",
+        "plaintext_count": 2,
+        "he_count": 2,
+        "match": true
+      },
+      {
+        "condition_code": "398254007",
+        "plaintext_count": 11,
+        "he_count": 11,
+        "match": true
+      },
+      {
+        "condition_code": "399211009",
+        "plaintext_count": 48,
+        "he_count": 48,
+        "match": true
+      },
+      {
+        "condition_code": "399261000",
+        "plaintext_count": 67,
+        "he_count": 67,
+        "match": true
+      },
+      {
+        "condition_code": "401303003",
+        "plaintext_count": 21,
+        "he_count": 21,
+        "match": true
+      },
+      {
+        "condition_code": "401314000",
+        "plaintext_count": 27,
+        "he_count": 27,
+        "match": true
+      },
+      {
+        "condition_code": "403190006",
+        "plaintext_count": 27,
+        "he_count": 27,
+        "match": true
+      },
+      {
+        "condition_code": "403191005",
+        "plaintext_count": 17,
+        "he_count": 17,
+        "match": true
+      },
+      {
+        "condition_code": "403192003",
+        "plaintext_count": 6,
+        "he_count": 6,
+        "match": true
+      },
+      {
+        "condition_code": "408512008",
+        "plaintext_count": 7,
+        "he_count": 7,
+        "match": true
+      },
+      {
+        "condition_code": "414545008",
+        "plaintext_count": 159,
+        "he_count": 159,
+        "match": true
+      },
+      {
+        "condition_code": "422587007",
+        "plaintext_count": 7,
+        "he_count": 7,
+        "match": true
+      },
+      {
+        "condition_code": "422650009",
+        "plaintext_count": 1018,
+        "he_count": 1018,
+        "match": true
+      },
+      {
+        "condition_code": "423315002",
+        "plaintext_count": 1058,
+        "he_count": 1058,
+        "match": true
+      },
+      {
+        "condition_code": "424132000",
+        "plaintext_count": 7,
+        "he_count": 7,
+        "match": true
+      },
+      {
+        "condition_code": "424393004",
+        "plaintext_count": 563,
+        "he_count": 563,
+        "match": true
+      },
+      {
+        "condition_code": "427419006",
+        "plaintext_count": 7,
+        "he_count": 7,
+        "match": true
+      },
+      {
+        "condition_code": "427898007",
+        "plaintext_count": 206,
+        "he_count": 206,
+        "match": true
+      },
+      {
+        "condition_code": "428251008",
+        "plaintext_count": 52,
+        "he_count": 52,
+        "match": true
+      },
+      {
+        "condition_code": "431855005",
+        "plaintext_count": 85,
+        "he_count": 85,
+        "match": true
+      },
+      {
+        "condition_code": "431856006",
+        "plaintext_count": 77,
+        "he_count": 77,
+        "match": true
+      },
+      {
+        "condition_code": "431857002",
+        "plaintext_count": 28,
+        "he_count": 28,
+        "match": true
+      },
+      {
+        "condition_code": "433144002",
+        "plaintext_count": 50,
+        "he_count": 50,
+        "match": true
+      },
+      {
+        "condition_code": "443165006",
+        "plaintext_count": 15,
+        "he_count": 15,
+        "match": true
+      },
+      {
+        "condition_code": "444448004",
+        "plaintext_count": 4,
+        "he_count": 4,
+        "match": true
+      },
+      {
+        "condition_code": "444470001",
+        "plaintext_count": 3,
+        "he_count": 3,
+        "match": true
+      },
+      {
+        "condition_code": "444814009",
+        "plaintext_count": 1181,
+        "he_count": 1181,
+        "match": true
+      },
+      {
+        "condition_code": "446096008",
+        "plaintext_count": 15,
+        "he_count": 15,
+        "match": true
+      },
+      {
+        "condition_code": "446654005",
+        "plaintext_count": 54,
+        "he_count": 54,
+        "match": true
+      },
+      {
+        "condition_code": "449868002",
+        "plaintext_count": 13,
+        "he_count": 13,
+        "match": true
+      },
+      {
+        "condition_code": "473461003",
+        "plaintext_count": 261,
+        "he_count": 261,
+        "match": true
+      },
+      {
+        "condition_code": "609496007",
+        "plaintext_count": 3,
+        "he_count": 3,
+        "match": true
+      },
+      {
+        "condition_code": "698306007",
+        "plaintext_count": 32,
+        "he_count": 32,
+        "match": true
+      },
+      {
+        "condition_code": "698754002",
+        "plaintext_count": 3,
+        "he_count": 3,
+        "match": true
+      },
+      {
+        "condition_code": "706870000",
+        "plaintext_count": 1,
+        "he_count": 1,
+        "match": true
+      },
+      {
+        "condition_code": "706893006",
+        "plaintext_count": 665,
+        "he_count": 665,
+        "match": true
+      },
+      {
+        "condition_code": "713197008",
+        "plaintext_count": 16,
+        "he_count": 16,
+        "match": true
+      },
+      {
+        "condition_code": "713458007",
+        "plaintext_count": 128,
+        "he_count": 128,
+        "match": true
+      },
+      {
+        "condition_code": "714628002",
+        "plaintext_count": 413,
+        "he_count": 413,
+        "match": true
+      },
+      {
+        "condition_code": "741062008",
+        "plaintext_count": 919,
+        "he_count": 919,
+        "match": true
+      },
+      {
+        "condition_code": "770349000",
+        "plaintext_count": 4,
+        "he_count": 4,
+        "match": true
+      },
+      {
+        "condition_code": "840539006",
+        "plaintext_count": 84,
+        "he_count": 84,
+        "match": true
+      },
+      {
+        "condition_code": "840544004",
+        "plaintext_count": 92,
+        "he_count": 92,
+        "match": true
+      },
+      {
+        "condition_code": "876882001",
+        "plaintext_count": 7,
+        "he_count": 7,
+        "match": true
+      },
+      {
+        "condition_code": "1149222004",
+        "plaintext_count": 128,
+        "he_count": 128,
+        "match": true
+      },
+      {
+        "condition_code": "1187604002",
+        "plaintext_count": 64,
+        "he_count": 64,
+        "match": true
+      },
+      {
+        "condition_code": "1255252008",
+        "plaintext_count": 14,
+        "he_count": 14,
+        "match": true
+      },
+      {
+        "condition_code": "1290882004",
+        "plaintext_count": 39,
+        "he_count": 39,
+        "match": true
+      },
+      {
+        "condition_code": "1121000119107",
+        "plaintext_count": 138,
+        "he_count": 138,
+        "match": true
+      },
+      {
+        "condition_code": "1231000119100",
+        "plaintext_count": 10,
+        "he_count": 10,
+        "match": true
+      },
+      {
+        "condition_code": "1501000119109",
+        "plaintext_count": 1,
+        "he_count": 1,
+        "match": true
+      },
+      {
+        "condition_code": "1551000119108",
+        "plaintext_count": 11,
+        "he_count": 11,
+        "match": true
+      },
+      {
+        "condition_code": "90781000119102",
+        "plaintext_count": 79,
+        "he_count": 79,
+        "match": true
+      },
+      {
+        "condition_code": "97331000119101",
+        "plaintext_count": 2,
+        "he_count": 2,
+        "match": true
+      },
+      {
+        "condition_code": "108631000119101",
+        "plaintext_count": 2,
+        "he_count": 2,
+        "match": true
+      },
+      {
+        "condition_code": "124171000119105",
+        "plaintext_count": 45,
+        "he_count": 45,
+        "match": true
+      },
+      {
+        "condition_code": "132281000119108",
+        "plaintext_count": 7,
+        "he_count": 7,
+        "match": true
+      },
+      {
+        "condition_code": "157141000119108",
+        "plaintext_count": 52,
+        "he_count": 52,
+        "match": true
+      },
+      {
+        "condition_code": "368581000119106",
+        "plaintext_count": 24,
+        "he_count": 24,
+        "match": true
+      },
+      {
+        "condition_code": "10939881000119105",
+        "plaintext_count": 193,
+        "he_count": 193,
+        "match": true
+      }
+    ]
+  },
+  "readmission_counting": {
+    "description": "Per-condition 30-day readmission counts \u2014 BFV EvalSum",
+    "overhead": {
+      "plaintext_total": 1064,
+      "he_total": 1064,
+      "absolute_error": 0,
+      "relative_error": 0.0,
+      "plain_time_ms": 0.0068,
+      "he_time_ms": 15.5242,
+      "overhead_factor": 2294.4,
+      "plain_memory_kb": 0.0,
+      "peak_memory_kb": 0.2
+    },
+    "top_conditions": [
+      {
+        "condition_code": "314529007",
+        "description": "Medication review due (situation)",
+        "readmission_count": 938
+      },
+      {
+        "condition_code": "66383009",
+        "description": "Gingivitis (disorder)",
+        "readmission_count": 64
+      },
+      {
+        "condition_code": "73595000",
+        "description": "Stress (finding)",
+        "readmission_count": 23
+      },
+      {
+        "condition_code": "160904001",
+        "description": "Part-time employment (finding)",
+        "readmission_count": 11
+      },
+      {
+        "condition_code": "18718003",
+        "description": "Gingival disease (disorder)",
+        "readmission_count": 8
+      },
+      {
+        "condition_code": "160903007",
+        "description": "Full-time employment (finding)",
+        "readmission_count": 7
+      },
+      {
+        "condition_code": "109570002",
+        "description": "Primary dental caries (disorder)",
+        "readmission_count": 4
+      },
+      {
+        "condition_code": "422650009",
+        "description": "Social isolation (finding)",
+        "readmission_count": 3
+      },
+      {
+        "condition_code": "706893006",
+        "description": "Victim of intimate partner abuse (finding)",
+        "readmission_count": 2
+      },
+      {
+        "condition_code": "307426000",
+        "description": "Acute infective cystitis (disorder)",
+        "readmission_count": 1
+      }
+    ]
+  },
+  "medication_cooccurrence": {
+    "description": "Drug-pair co-occurrence counts \u2014 BFV Encrypt\u2192Decrypt",
+    "overhead": {
+      "plaintext_total": 1635,
+      "he_total": 1635,
+      "absolute_error": 0,
+      "relative_error": 0.0,
+      "plain_time_ms": 0.0033,
+      "he_time_ms": 4.9635,
+      "overhead_factor": 1523.0,
+      "plain_memory_kb": 0.2,
+      "peak_memory_kb": 0.6
+    },
+    "pairs": [
+      {
+        "drug_a_code": "1535362",
+        "drug_b_code": "313782",
+        "drug_a_desc": "sodium fluoride 0.0272 MG/MG Oral G",
+        "drug_b_desc": "Acetaminophen 325 MG Oral Tablet",
+        "count": 407,
+        "he_count": 407
+      },
+      {
+        "drug_a_code": "1535362",
+        "drug_b_code": "849574",
+        "drug_a_desc": "sodium fluoride 0.0272 MG/MG Oral G",
+        "drug_b_desc": "Naproxen sodium 220 MG Oral Tablet",
+        "count": 206,
+        "he_count": 206
+      },
+      {
+        "drug_a_code": "1535362",
+        "drug_b_code": "562251",
+        "drug_a_desc": "sodium fluoride 0.0272 MG/MG Oral G",
+        "drug_b_desc": "Amoxicillin 250 MG / Clavulanate 12",
+        "count": 172,
+        "he_count": 172
+      },
+      {
+        "drug_a_code": "1535362",
+        "drug_b_code": "314076",
+        "drug_a_desc": "sodium fluoride 0.0272 MG/MG Oral G",
+        "drug_b_desc": "lisinopril 10 MG Oral Tablet",
+        "count": 161,
+        "he_count": 161
+      },
+      {
+        "drug_a_code": "1535362",
+        "drug_b_code": "310965",
+        "drug_a_desc": "sodium fluoride 0.0272 MG/MG Oral G",
+        "drug_b_desc": "Ibuprofen 200 MG Oral Tablet",
+        "count": 139,
+        "he_count": 139
+      },
+      {
+        "drug_a_code": "313782",
+        "drug_b_code": "849574",
+        "drug_a_desc": "Acetaminophen 325 MG Oral Tablet",
+        "drug_b_desc": "Naproxen sodium 220 MG Oral Tablet",
+        "count": 97,
+        "he_count": 97
+      },
+      {
+        "drug_a_code": "313782",
+        "drug_b_code": "562251",
+        "drug_a_desc": "Acetaminophen 325 MG Oral Tablet",
+        "drug_b_desc": "Amoxicillin 250 MG / Clavulanate 12",
+        "count": 86,
+        "he_count": 86
+      },
+      {
+        "drug_a_code": "313782",
+        "drug_b_code": "314076",
+        "drug_a_desc": "Acetaminophen 325 MG Oral Tablet",
+        "drug_b_desc": "lisinopril 10 MG Oral Tablet",
+        "count": 80,
+        "he_count": 80
+      },
+      {
+        "drug_a_code": "313782",
+        "drug_b_code": "310965",
+        "drug_a_desc": "Acetaminophen 325 MG Oral Tablet",
+        "drug_b_desc": "Ibuprofen 200 MG Oral Tablet",
+        "count": 65,
+        "he_count": 65
+      },
+      {
+        "drug_a_code": "849574",
+        "drug_b_code": "314076",
+        "drug_a_desc": "Naproxen sodium 220 MG Oral Tablet",
+        "drug_b_desc": "lisinopril 10 MG Oral Tablet",
+        "count": 44,
+        "he_count": 44
+      },
+      {
+        "drug_a_code": "849574",
+        "drug_b_code": "310965",
+        "drug_a_desc": "Naproxen sodium 220 MG Oral Tablet",
+        "drug_b_desc": "Ibuprofen 200 MG Oral Tablet",
+        "count": 41,
+        "he_count": 41
+      },
+      {
+        "drug_a_code": "849574",
+        "drug_b_code": "562251",
+        "drug_a_desc": "Naproxen sodium 220 MG Oral Tablet",
+        "drug_b_desc": "Amoxicillin 250 MG / Clavulanate 12",
+        "count": 40,
+        "he_count": 40
+      },
+      {
+        "drug_a_code": "562251",
+        "drug_b_code": "310965",
+        "drug_a_desc": "Amoxicillin 250 MG / Clavulanate 12",
+        "drug_b_desc": "Ibuprofen 200 MG Oral Tablet",
+        "count": 35,
+        "he_count": 35
+      },
+      {
+        "drug_a_code": "314076",
+        "drug_b_code": "310965",
+        "drug_a_desc": "lisinopril 10 MG Oral Tablet",
+        "drug_b_desc": "Ibuprofen 200 MG Oral Tablet",
+        "count": 32,
+        "he_count": 32
+      },
+      {
+        "drug_a_code": "562251",
+        "drug_b_code": "314076",
+        "drug_a_desc": "Amoxicillin 250 MG / Clavulanate 12",
+        "drug_b_desc": "lisinopril 10 MG Oral Tablet",
+        "count": 30,
+        "he_count": 30
+      }
+    ]
+  },
+  "prevalence_by_age": {
+    "description": "Unique patients per age bracket \u2014 BFV Encrypt\u2192Decrypt",
+    "overhead": {
+      "plaintext_total": 1111,
+      "he_total": 1111,
+      "absolute_error": 0,
+      "relative_error": 0.0,
+      "plain_time_ms": 0.003,
+      "he_time_ms": 5.1674,
+      "overhead_factor": 1694.2,
+      "plain_memory_kb": 0.1,
+      "peak_memory_kb": 0.6
+    },
+    "brackets": [
+      {
+        "bracket": "0\u201318",
+        "plaintext_count": 238,
+        "he_count": 238
+      },
+      {
+        "bracket": "19\u201340",
+        "plaintext_count": 275,
+        "he_count": 275
+      },
+      {
+        "bracket": "41\u201360",
+        "plaintext_count": 309,
+        "he_count": 309
+      },
+      {
+        "bracket": "60+",
+        "plaintext_count": 289,
+        "he_count": 289
+      }
+    ]
+  },
+  "hospitalization_duration": {
+    "description": "Encounter counts per hospitalization duration bucket \u2014 BFV Encrypt\u2192Decrypt",
+    "overhead": {
+      "plaintext_total": 61919,
+      "he_total": 61919,
+      "absolute_error": 0,
+      "relative_error": 0.0,
+      "plain_time_ms": 0.004,
+      "he_time_ms": 5.0655,
+      "overhead_factor": 1277.9,
+      "plain_memory_kb": 0.1,
+      "peak_memory_kb": 0.6
+    },
+    "buckets": [
+      {
+        "bucket": "<1 day",
+        "plaintext_count": 60633,
+        "he_count": 60633
+      },
+      {
+        "bucket": "1\u20133 days",
+        "plaintext_count": 490,
+        "he_count": 490
+      },
+      {
+        "bucket": "3\u20137 days",
+        "plaintext_count": 340,
+        "he_count": 340
+      },
+      {
+        "bucket": "7+ days",
+        "plaintext_count": 456,
+        "he_count": 456
+      }
+    ]
+  }
+}
